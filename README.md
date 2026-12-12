@@ -6,7 +6,7 @@ Installers for the Tutor Spark apps.
 
 The student app opens your teacher's Tutor Spark class in its own window.
 
-**Download:** [Tutor-Spark-Student-Setup.exe](https://github.com/whoknewglue/tutor-spark-releases/releases/latest/download/Tutor-Spark-Student-Setup.exe)
+**Download:** [Tutor Spark Student Setup.exe](https://github.com/whoknewglue/tutor-spark-releases/releases/latest/download/Tutor.Spark.Student.Setup.exe)
 
 This link always gives the newest version.
 
